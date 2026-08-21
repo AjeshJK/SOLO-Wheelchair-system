@@ -26,3 +26,12 @@ support from government and startup ecosystem organizations, including:
 ### Clamping Mechanism
 
 ![Clamping Mechanism](Images/Assembly_clamp.png)
+
+## Working Demonstration
+
+The fabricated SOLO Wheel-Chair System was tested to demonstrate its
+ability to convert a conventional wheelchair into a powered mobility
+platform.
+
+
+▶️ **[Watch the Working Demonstration Video](https://drive.google.com/file/d/1GdPJw5ox7NSKYPuwnOpYoOM7pPgo8a6u/view?usp=sharing)**
