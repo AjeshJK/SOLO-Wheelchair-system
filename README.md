@@ -10,6 +10,14 @@ interface**. The clamping mechanisms are fabricated from
 **stainless-steel (SS) sheet metal**, providing a secure attachment
 to the wheelchair.
 
+## Funding & Institutional Support
+
+The SOLO Wheel-Chair System was developed with financial and institutional
+support from government and startup ecosystem organizations, including:
+
+- **Department of Science & Technology (DST), Government of India**
+- **Kerala Startup Mission (KSUM), Government of Kerala**
+
 ### CAD Assembly
 
 ![Assembly View](Images/Assembly_front.png)
